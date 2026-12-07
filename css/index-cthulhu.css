@@ -41,7 +41,11 @@ td.legend {
 td.spacer {
     background: rgba(255,255,255,0);
 }
-  
+
+.threecol {
+     column-rule: 1px solid ForestGreen;
+ }
+
 /* Add a red background color to navbar links on hover */
 .navbar a:hover, .dropdown:hover .dropbtn {
   background-color: ForestGreen;
