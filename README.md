@@ -20,6 +20,12 @@ attribution. Some of the older TXT files say they may only be used
 non-commercially. That is no longer a requirement. Everything is
 available under cc-by-4.0. If you need me to update a specific file to say that before you're comfortable using it [just tell me](mailto:shannon.appelcline@gmail.com).
 
+## About the Website
+
+These indices are also available online at:
+
+[https://zinedex.designers-and-dragons.com/](https://zinedex.designers-and-dragons.com/)
+
 ## About the Repo
 
 This repo exists mainly so that you (and I) can easily download these
